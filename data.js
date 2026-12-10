@@ -4807,7 +4807,7 @@ const books = [
     "category": "Social Science(s)",
     "ownership": "Library",
     "status": "Finished",
-    "dateCompleted": "46348",
+    "dateCompleted": "2026-11-22",
     "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00401.jpg",
     "id": 401,
     "summary": "This thought-provoking work by physicist and philosopher David Bohm explores the nature of human communication and proposes a radical approach to collective inquiry and shared meaning. Distinguishing true, open-ended conversation from mere discussion or debate—which often reinforce rigid assumptions and fragmented thinking—the author examines how deeply ingrained beliefs and unspoken prejudices create barriers to genuine understanding. By advocating for a collaborative process in which participants suspend their judgments, listen without a hidden agenda, and observe their own thought processes in real time, the text demonstrates how groups can uncover hidden biases and generate new collective insights. Ultimately, it offers a transformative framework for overcoming social fragmentation and fostering deeper, more coherent relationships across diverse communities."
