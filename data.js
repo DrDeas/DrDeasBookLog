@@ -4811,5 +4811,17 @@ const books = [
     "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00401.jpg",
     "id": 401,
     "summary": "This thought-provoking work by physicist and philosopher David Bohm explores the nature of human communication and proposes a radical approach to collective inquiry and shared meaning. Distinguishing true, open-ended conversation from mere discussion or debate—which often reinforce rigid assumptions and fragmented thinking—the author examines how deeply ingrained beliefs and unspoken prejudices create barriers to genuine understanding. By advocating for a collaborative process in which participants suspend their judgments, listen without a hidden agenda, and observe their own thought processes in real time, the text demonstrates how groups can uncover hidden biases and generate new collective insights. Ultimately, it offers a transformative framework for overcoming social fragmentation and fostering deeper, more coherent relationships across diverse communities."
+  },
+  {
+    "number": 402,
+    "title": "The Future",
+    "author": "Nick Montfort",
+    "category": "Science",
+    "ownership": "Library",
+    "status": "In Progress",
+    "dateCompleted": "",
+    "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00402.jpg",
+    "id": 402,
+    "summary": "This incisive volume challenges the conventional, passive approach to forecasting tomorrow, arguing instead that what lies ahead is something we must actively design, build, and make rather than merely predict. Drawing on the history of computing, literature, design, and science fiction, the author critiques corporate and technocratic visions that treat human destiny as an inevitable outcome of market trends or algorithmic projections. By examining how radical imagination, creative inquiry, and intentional world-building have historically shaped technological and cultural progress, the text demonstrates that envisioning alternative possibilities is essential to breaking free from narrow, predetermined trajectories. Ultimately, it offers an empowering call to action, urging thinkers, artists, and everyday citizens to reclaim agency and collaboratively construct more humane and imaginative worlds."
   }
 ];
