@@ -3871,7 +3871,7 @@ const books = [
     "category": "Religion",
     "ownership": "Digital",
     "status": "Finished",
-    "dateCompleted": "2023-03-25",
+    "dateCompleted": "2025-03-25",
     "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00323.jpg",
     "id": 323,
     "summary": "This book delves into the ancient Babylonian account of the Great Flood, drawing on a cuneiform tablet that details the construction of an ark, predating the biblical narrative. It meticulously examines the linguistic and archaeological evidence, offering insights into the origins and evolution of the flood story across various cultures. The author, a leading expert in ancient Mesopotamian languages, deciphers the tablet's instructions for building the vessel, revealing a sophisticated understanding of ancient shipbuilding and a fascinating parallel to well-known flood myths."
