@@ -4835,5 +4835,17 @@ const books = [
     "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00403.jpg",
     "id": 403,
     "summary": "This anthology gathers the farewell verses that Japanese Zen monks and haiku poets wrote, or are said to have spoken, as death approached. In Japan, composing a final poem became a cultivated custom, a last effort to meet mortality with clarity, humor, resignation, or wonder. The book opens with an introduction tracing the custom through Japanese history and culture. It covers the influence of Zen Buddhism, the samurai ethos, and the seasonal imagery and compression of classical Japanese poetry, and shows how ideas of impermanence, emptiness, and nature shaped the way people faced their end. The poems range from solemn to playful, defiant, or startlingly ordinary, and together they offer an intimate look at how people across centuries tried to sum up a life and let it go."
+  },
+  {
+    "number": 404,
+    "title": "People Analytics: Using Data-Driven HR and Gen AI as a Business Asset",
+    "author": "Cole Napper",
+    "category": "Business",
+    "ownership": "Physical",
+    "status": "In Progress",
+    "dateCompleted": "",
+    "customCoverUrl": "https://raw.githubusercontent.com/DrDeas/DrDeasBookLog/refs/heads/main/images/Book_00404.jpg",
+    "id": 404,
+    "summary": "This practical guide explains how HR professionals and business leaders can leverage workforce data, advanced analytics, and generative AI to drive measurable business performance. Written by an industry expert, it details how to transition human resources from intuition-based decisions to a strategic, data-driven asset by building robust data infrastructure, implementing ethical AI-driven insights, and adopting predictive models. Through actionable frameworks and real-world case studies from major corporations, the text demonstrates how to optimize talent acquisition, enhance employee retention, and align workforce management with broader strategic business goals."
   }
 ];
